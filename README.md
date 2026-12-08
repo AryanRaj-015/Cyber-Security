@@ -88,6 +88,12 @@ Reviewed employee access and an event log to identify excessive permissions and 
 
 > **Lab write-up:** [Access control worksheet](Projects/Practice-Cybersecurity-Access-Control-Worksheet/README.md)
 
+#### Vulnerability Assessment
+
+Assessed risks to a publicly reachable e-commerce database and documented a prioritized remediation strategy.
+
+> **Lab write-up:** [Vulnerability assessment report](Projects/Practice-Cybersecurity-Vulnerability-assessment-report/README.md)
+
 #### Risk Assessment
 
 Recorded and prioritized risks for a banking environment using likelihood and severity ratings.
