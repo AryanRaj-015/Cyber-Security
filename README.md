@@ -18,7 +18,7 @@
 
 Building practical cybersecurity skills through structured coursework and hands-on labs. This portfolio documents work in security audits, risk assessment, incident response, network analysis, Linux, SQL, and cryptography.
 
-**Current focus:** Course 5 - Assets, Threats, and Vulnerabilities (3 of 4 modules complete).
+**Course 5 completed:** Assets, Threats, and Vulnerabilities - 8 December 2026.
 
 ## Focus Areas
 
@@ -38,7 +38,7 @@ Building practical cybersecurity skills through structured coursework and hands-
 | 2 | Play It Safe: Manage Security Risks | Complete - 4/4 modules | 29 July 2026 | [View certificate](Cybersecurity-Certificates/2-Coursera-CyberSecurity-Y6B6B0Z7J0CY.pdf) |
 | 3 | Connect and Protect: Networks and Network Security | Complete - 4/4 modules | 14 September 2026 | [View certificate](Cybersecurity-Certificates/3-Coursera-Cybersecurity-ZEHF0JOT6J3M.pdf) |
 | 4 | Tools of the Trade: Linux and SQL | Complete - 4/4 modules | 22 October 2026 | [View certificate](Cybersecurity-Certificates/4-Coursera-Cybersecurity-ANPJXBP5DSOF.pdf) |
-| 5 | Assets, Threats, and Vulnerabilities | In progress - 3/4 modules | - | - |
+| 5 | Assets, Threats, and Vulnerabilities | Complete - 4/4 modules | 8 December 2026 | [View certificate](Cybersecurity-Certificates/5-Coursera-Cybersecurity-S1OG5FFRUSCC.pdf) |
 
 ## Projects
 
