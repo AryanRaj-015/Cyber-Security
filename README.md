@@ -18,7 +18,8 @@
 
 Building practical cybersecurity skills through structured coursework and hands-on labs. This portfolio documents work in security audits, risk assessment, incident response, network analysis, Linux, SQL, and cryptography.
 
-**Course 5 completed:** Assets, Threats, and Vulnerabilities - 8 December 2026.
+**Current focus:** Course 6 - Sound the Alarm: Detection and Response.
+**Completed:** Course 5 - Assets, Threats, and Vulnerabilities (8 December 2026).
 
 ## Focus Areas
 
@@ -39,6 +40,7 @@ Building practical cybersecurity skills through structured coursework and hands-
 | 3 | Connect and Protect: Networks and Network Security | Complete - 4/4 modules | 14 September 2026 | [View certificate](Cybersecurity-Certificates/3-Coursera-Cybersecurity-ZEHF0JOT6J3M.pdf) |
 | 4 | Tools of the Trade: Linux and SQL | Complete - 4/4 modules | 22 October 2026 | [View certificate](Cybersecurity-Certificates/4-Coursera-Cybersecurity-ANPJXBP5DSOF.pdf) |
 | 5 | Assets, Threats, and Vulnerabilities | Complete - 4/4 modules | 8 December 2026 | [View certificate](Cybersecurity-Certificates/5-Coursera-Cybersecurity-S1OG5FFRUSCC.pdf) |
+| 6 | Sound the Alarm: Detection and Response | In progress | - | - |
 
 ## Projects
 
@@ -105,6 +107,14 @@ Recorded and prioritized risks for a banking environment using likelihood and se
 Analyzed an accidental external disclosure and applied least-privilege recommendations.
 
 > **Lab write-up:** [Data leak and least-privilege review](Projects/Practice-Cybersecurity-Data-leak-worksheet/README.md)
+
+---
+
+### Course 6 | Sound the Alarm: Detection and Response
+
+Building skills in incident detection, investigation, evidence collection, and response.
+
+> **Course workspace:** [Course 6 labs and write-ups](Projects/Course-6-Sound-the-Alarm-Detection-and-Response/README.md)
 
 ---
 
