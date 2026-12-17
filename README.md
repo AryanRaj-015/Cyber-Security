@@ -16,7 +16,7 @@
 
 ## Profile
 
-Building practical cybersecurity skills through structured coursework and hands-on labs. This portfolio documents work in security audits, risk assessment, incident response, network analysis, Linux, SQL, and cryptography.
+Building practical cybersecurity skills through structured coursework and hands-on labs. This portfolio documents work in security audits, risk assessment, incident response, detection and response, network and log analysis, Linux, SQL, and cryptography.
 
 **Course 5 completed:** Assets, Threats, and Vulnerabilities - 8 December 2026.
 
@@ -26,9 +26,10 @@ Building practical cybersecurity skills through structured coursework and hands-
 |---|---|
 | **Risk and audits** | Security assessments, risk registers, and data leak analysis |
 | **Access control** | Role-based access, least privilege, and account lifecycle review |
-| **Networks and response** | Incident documentation, TCP/HTTP traffic, and Wireshark analysis |
+| **Detection and incident response** | Incident-response lifecycle, event triage, SIEM/IDS concepts, and evidence handling |
+| **Networks and log analysis** | Packet-capture analysis, TCP/HTTP traffic, security logs, and incident documentation |
 | **Linux and cryptography** | Bash, hidden-file discovery, Caesar ciphers, and OpenSSL decryption |
-| **Tools** | Linux, SQL, Wireshark, and OpenSSL |
+| **Tools** | Linux, SQL, Wireshark, OpenSSL, and SIEM/IDS query concepts |
 
 ## Training
 
@@ -39,6 +40,7 @@ Building practical cybersecurity skills through structured coursework and hands-
 | 3 | Connect and Protect: Networks and Network Security | Complete - 4/4 modules | 14 September 2026 | [View certificate](Cybersecurity-Certificates/3-Coursera-Cybersecurity-ZEHF0JOT6J3M.pdf) |
 | 4 | Tools of the Trade: Linux and SQL | Complete - 4/4 modules | 22 October 2026 | [View certificate](Cybersecurity-Certificates/4-Coursera-Cybersecurity-ANPJXBP5DSOF.pdf) |
 | 5 | Assets, Threats, and Vulnerabilities | Complete - 4/4 modules | 8 December 2026 | [View certificate](Cybersecurity-Certificates/5-Coursera-Cybersecurity-S1OG5FFRUSCC.pdf) |
+| 6 | Sound the Alarm: Detection and Response | Complete - 4/4 modules | 17 December 2026 | [View certificate](Cybersecurity-Certificates/6-Coursera-Cybersecurity-ZHMAPE55Y14B.pdf) |
 
 ## Projects
 
@@ -105,6 +107,14 @@ Recorded and prioritized risks for a banking environment using likelihood and se
 Analyzed an accidental external disclosure and applied least-privilege recommendations.
 
 > **Lab write-up:** [Data leak and least-privilege review](Projects/Practice-Cybersecurity-Data-leak-worksheet/README.md)
+
+---
+
+### Course 6 | Sound the Alarm: Detection and Response
+
+Completed all four course modules, covering incident-response lifecycle and team roles, network-traffic and packet-capture analysis, evidence and timeline review, and detection/monitoring with IDS and SIEM concepts.
+
+> **Course overview and learning outcomes:** [Sound the Alarm: Detection and Response](Projects/Google-Cybersecurity-Course-6-Sound-the-Alarm-Detection-and-Response/README.md)
 
 ---
 
