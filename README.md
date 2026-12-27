@@ -16,9 +16,9 @@
 
 ## Profile
 
-Building practical cybersecurity skills through structured coursework and hands-on labs. This portfolio documents work in security audits, risk assessment, incident response, detection and response, network and log analysis, Linux, SQL, and cryptography.
+Building practical cybersecurity skills through structured coursework and hands-on labs. This portfolio documents work in security audits, risk assessment, incident response, detection and response, network and log analysis, Linux, SQL, and cryptography, with additional coursework in Python automation and career readiness.
 
-**Course 5 completed:** Assets, Threats, and Vulnerabilities - 8 December 2026.
+**Recently completed:** Put It to Work: Prepare for Cybersecurity Jobs - 27 December 2026.
 
 ## Focus Areas
 
@@ -28,8 +28,10 @@ Building practical cybersecurity skills through structured coursework and hands-
 | **Access control** | Role-based access, least privilege, and account lifecycle review |
 | **Detection and incident response** | Incident-response lifecycle, event triage, SIEM/IDS concepts, and evidence handling |
 | **Networks and log analysis** | Packet-capture analysis, TCP/HTTP traffic, security logs, and incident documentation |
+| **Python automation coursework** | Python fundamentals, functions, regular expressions, file parsing, and debugging |
+| **Cybersecurity career readiness** | Incident escalation, stakeholder communication, ethical practice, and career preparation |
 | **Linux and cryptography** | Bash, hidden-file discovery, Caesar ciphers, and OpenSSL decryption |
-| **Tools** | Linux, SQL, Wireshark, OpenSSL, and SIEM/IDS query concepts |
+| **Tools and languages** | Linux, SQL, Python coursework, Wireshark, OpenSSL, and SIEM/IDS query concepts |
 
 ## Training
 
@@ -41,6 +43,9 @@ Building practical cybersecurity skills through structured coursework and hands-
 | 4 | Tools of the Trade: Linux and SQL | Complete - 4/4 modules | 22 October 2026 | [View certificate](Cybersecurity-Certificates/4-Coursera-Cybersecurity-ANPJXBP5DSOF.pdf) |
 | 5 | Assets, Threats, and Vulnerabilities | Complete - 4/4 modules | 8 December 2026 | [View certificate](Cybersecurity-Certificates/5-Coursera-Cybersecurity-S1OG5FFRUSCC.pdf) |
 | 6 | Sound the Alarm: Detection and Response | Complete - 4/4 modules | 17 December 2026 | [View certificate](Cybersecurity-Certificates/6-Coursera-Cybersecurity-ZHMAPE55Y14B.pdf) |
+| 7 | Automate Cybersecurity Tasks with Python | Complete | 26 December 2026 | [View certificate](Cybersecurity-Certificates/7-Coursera-Cybersecurity-8QCLGTCMYQJ5.pdf) |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | Complete | 27 December 2026 | [View certificate](Cybersecurity-Certificates/8-Coursera-Cybersecurity-EZMISSDCD2X2.pdf) |
+| Additional | Accelerate Your Job Search with AI | Complete | 26 December 2026 | [View certificate](Cybersecurity-Certificates/9-Coursera-Cybersecurity-H6W2RQTCFOHJ.pdf) |
 
 ## Projects
 
@@ -115,6 +120,30 @@ Analyzed an accidental external disclosure and applied least-privilege recommend
 Completed all four course modules, covering incident-response lifecycle and team roles, network-traffic and packet-capture analysis, evidence and timeline review, and detection/monitoring with IDS and SIEM concepts.
 
 > **Course overview and learning outcomes:** [Sound the Alarm: Detection and Response](Projects/Google-Cybersecurity-Course-6-Sound-the-Alarm-Detection-and-Response/README.md)
+
+---
+
+### Course 7 | Automate Cybersecurity Tasks with Python
+
+Coursework covers Python fundamentals and their use in security contexts, including functions, strings and lists, regular expressions, file parsing, readable code, and debugging.
+
+> **Course overview and learning outcomes:** [Automate Cybersecurity Tasks with Python](Projects/Google-Cybersecurity-Course-7-Automate-Cybersecurity-Tasks-with-Python/README.md)
+
+---
+
+### Course 8 | Put It to Work: Prepare for Cybersecurity Jobs
+
+Coursework covers security incident escalation, ethical practice, communicating with stakeholders, engaging with the cybersecurity community, and using AI to support cybersecurity workflows.
+
+> **Course overview and learning outcomes:** [Prepare for Cybersecurity Jobs](Projects/Google-Cybersecurity-Course-8-Prepare-for-Cybersecurity-Jobs/README.md)
+
+---
+
+### Additional Training | Accelerate Your Job Search with AI
+
+Completed additional career-readiness training on using AI tools to explore skills, organize a job search, prepare application materials, and practice interviews.
+
+> **Course overview:** [Accelerate Your Job Search with AI](Projects/Additional-Training-Accelerate-Your-Job-Search-with-AI/README.md)
 
 ---
 
