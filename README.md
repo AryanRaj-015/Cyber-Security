@@ -43,9 +43,9 @@ Building practical cybersecurity skills through structured coursework and hands-
 | 4 | Tools of the Trade: Linux and SQL | Complete - 4/4 modules | 22 October 2026 | [View certificate](Cybersecurity-Certificates/4-Coursera-Cybersecurity-ANPJXBP5DSOF.pdf) |
 | 5 | Assets, Threats, and Vulnerabilities | Complete - 4/4 modules | 8 December 2026 | [View certificate](Cybersecurity-Certificates/5-Coursera-Cybersecurity-S1OG5FFRUSCC.pdf) |
 | 6 | Sound the Alarm: Detection and Response | Complete - 4/4 modules | 17 December 2026 | [View certificate](Cybersecurity-Certificates/6-Coursera-Cybersecurity-ZHMAPE55Y14B.pdf) |
-| 7 | Automate Cybersecurity Tasks with Python | Complete | 26 December 2026 | [View certificate](Cybersecurity-Certificates/7-Coursera-Cybersecurity-8QCLGTCMYQJ5.pdf) |
-| 8 | Put It to Work: Prepare for Cybersecurity Jobs | Complete | 27 December 2026 | [View certificate](Cybersecurity-Certificates/8-Coursera-Cybersecurity-EZMISSDCD2X2.pdf) |
-| Additional | Accelerate Your Job Search with AI | Complete | 26 December 2026 | [View certificate](Cybersecurity-Certificates/9-Coursera-Cybersecurity-H6W2RQTCFOHJ.pdf) |
+| 7 | Automate Cybersecurity Tasks with Python | Complete - 4/4 modules | 26 December 2026 | [View certificate](Cybersecurity-Certificates/7-Coursera-Cybersecurity-8QCLGTCMYQJ5.pdf) |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | Complete - 4/4 modules | 27 December 2026 | [View certificate](Cybersecurity-Certificates/8-Coursera-Cybersecurity-EZMISSDCD2X2.pdf) |
+| Additional | Accelerate Your Job Search with AI | Complete - 4/4 modules | 26 December 2026 | [View certificate](Cybersecurity-Certificates/9-Coursera-Cybersecurity-H6W2RQTCFOHJ.pdf) |
 
 ## Projects
 
