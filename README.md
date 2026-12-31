@@ -26,7 +26,7 @@ Building practical cybersecurity skills through structured coursework and hands-
 
 <p align="center"><img src="Cybersecurity-Certificates/Google-Cybersecurity-Professional-Certificate-31-Dec-2026.png" alt="Full Google Cybersecurity Professional Certificate awarded to Aryan Raj Singh, showing completion of all nine courses on December 31, 2026" width="900"></p>
 
-<p align="center"><strong><a href="Cybersecurity-Certificates/Google-Cybersecurity-Professional-Certificate-31-Dec-2026.pdf">View or download the full 9-course professional certificate (PDF)</a></strong> · <a href="https://coursera.org/verify/professional-cert/IEOMXJGG05YR">Verify on Coursera</a></p>
+<p align="center"><strong><a href="Cybersecurity-Certificates/Google-Cybersecurity-Professional-Certificate-31-Dec-2026.pdf">View the full 9-course professional certificate (PDF)</a></strong> · <a href="https://coursera.org/verify/professional-cert/IEOMXJGG05YR">Verify on Coursera</a></p>
 
 ## Focus Areas
 
