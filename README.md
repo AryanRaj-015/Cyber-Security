@@ -2,11 +2,17 @@
 
 <h1>Aryan Raj Singh</h1>
 
+<p><strong>Google Cybersecurity Professional Certificate</strong></p>
+<p>Completed all nine courses · Issued December 31, 2026</p>
+<p><a href="https://www.credly.com/go/TI30PvUf"><img src="Cybersecurity-Certificates/Google-Cybersecurity-Professional-Certificate-v2-Badge.png" alt="Google Cybersecurity Professional Certificate (v.2) digital badge issued to Aryan Raj on December 31, 2026; select to verify this separate badge on Credly" width="220"></a></p>
+<p><em>Separate digital badge · <a href="https://www.credly.com/go/TI30PvUf">Verify badge on Credly</a></em></p>
+<p><a href="Cybersecurity-Certificates/Google-Cybersecurity-Professional-Certificate-31-Dec-2026.pdf"><strong>View the full 9-course certificate (PDF)</strong></a> · <a href="https://coursera.org/verify/professional-cert/IEOMXJGG05YR">Verify the full certificate on Coursera</a></p>
+
 <p><strong>Cybersecurity Portfolio</strong></p>
-<p>Google Cybersecurity Professional Certificate | Coursework | Hands-on labs</p>
+<p>Coursework | Hands-on labs</p>
 <p>
   <a href="#focus-areas">Focus Areas</a> |
-  <a href="#training">Training</a> |
+  <a href="#supporting-training">Supporting Training</a> |
   <a href="#projects">Projects</a>
 </p>
 
@@ -16,9 +22,7 @@
 
 ## Profile
 
-Building practical cybersecurity skills through structured coursework and hands-on labs. This portfolio documents work in security audits, risk assessment, incident response, detection and response, network and log analysis, Linux, SQL, and cryptography, with additional coursework in Python automation and career readiness.
-
-**Recently completed:** Put It to Work: Prepare for Cybersecurity Jobs - 27 December 2026.
+Building practical cybersecurity skills through structured coursework and hands-on labs. This portfolio documents work in security audits, risk assessment, incident response, detection and response, network and log analysis, Linux, SQL, cryptography, Python automation, and career readiness.
 
 ## Focus Areas
 
@@ -33,7 +37,11 @@ Building practical cybersecurity skills through structured coursework and hands-
 | **Linux and cryptography** | Bash, hidden-file discovery, Caesar ciphers, and OpenSSL decryption |
 | **Tools and languages** | Linux, SQL, Python coursework, Wireshark, OpenSSL, and SIEM/IDS query concepts |
 
-## Training
+## Supporting Training
+
+### Nine courses in the professional certificate
+
+These are the nine components of the Google Cybersecurity Professional Certificate featured above. The individual course certificates support the full professional certificate; they are not separate program credentials.
 
 | # | Course | Status | Completed | Certificate |
 |---:|---|---|---|---|
@@ -45,7 +53,7 @@ Building practical cybersecurity skills through structured coursework and hands-
 | 6 | Sound the Alarm: Detection and Response | Complete - 4/4 modules | 17 December 2026 | [View certificate](Cybersecurity-Certificates/6-Coursera-Cybersecurity-ZHMAPE55Y14B.pdf) |
 | 7 | Automate Cybersecurity Tasks with Python | Complete - 4/4 modules | 26 December 2026 | [View certificate](Cybersecurity-Certificates/7-Coursera-Cybersecurity-8QCLGTCMYQJ5.pdf) |
 | 8 | Put It to Work: Prepare for Cybersecurity Jobs | Complete - 4/4 modules | 27 December 2026 | [View certificate](Cybersecurity-Certificates/8-Coursera-Cybersecurity-EZMISSDCD2X2.pdf) |
-| Additional | Accelerate Your Job Search with AI | Complete - 4/4 modules | 26 December 2026 | [View certificate](Cybersecurity-Certificates/9-Coursera-Cybersecurity-H6W2RQTCFOHJ.pdf) |
+| 9 | Accelerate Your Job Search with AI | Complete - 4/4 modules | 26 December 2026 | [View certificate](Cybersecurity-Certificates/9-Coursera-Cybersecurity-H6W2RQTCFOHJ.pdf) |
 
 ## Projects
 
@@ -139,9 +147,9 @@ Coursework covers security incident escalation, ethical practice, communicating 
 
 ---
 
-### Additional Training | Accelerate Your Job Search with AI
+### Course 9 | Accelerate Your Job Search with AI
 
-Completed additional career-readiness training on using AI tools to explore skills, organize a job search, prepare application materials, and practice interviews.
+Completed the ninth course in the Google Cybersecurity Professional Certificate, covering use of AI tools to explore skills, organize a job search, prepare application materials, and practice interviews.
 
 > **Course overview:** [Accelerate Your Job Search with AI](Projects/Additional-Training-Accelerate-Your-Job-Search-with-AI/README.md)
 

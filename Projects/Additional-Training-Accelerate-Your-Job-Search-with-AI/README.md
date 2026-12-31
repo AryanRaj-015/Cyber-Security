@@ -1,5 +1,6 @@
-# Additional Training: Accelerate Your Job Search with AI
+# Course 9: Accelerate Your Job Search with AI
 
+- **Program:** Google Cybersecurity Professional Certificate
 - **Platform:** Coursera
 - **Completion:** 26 December 2026
 - **Status:** Complete
@@ -9,6 +10,6 @@
 
 ## Course overview
 
-This optional Google Career Certificate course covers strategies for using AI to support a job search, including identifying skills, planning and tracking applications, preparing application materials, and practicing for interviews.
+This ninth course in the Google Cybersecurity Professional Certificate covers strategies for using AI to support a job search, including identifying skills, planning and tracking applications, preparing application materials, and practicing for interviews.
 
 This page describes the course focus and does not claim additional standalone projects.
